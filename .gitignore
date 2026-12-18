@@ -1,3 +1,4 @@
+# 运行产生的数据库和日志不入库。已经入库的旧文件在清理提交里删除。
 __pycache__/
 *.pyc
 data/study_coach.db*
